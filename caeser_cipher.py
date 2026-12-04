@@ -14,5 +14,14 @@ def decode(text):
 print(decode("BMETXIO"))
 
 
+y = "ABC"
+for i in y:
+    t=ord(i[0])+1
+    print(chr(t))
+
+z = "IHTBC"
+for i in z:
+    w=ord(i[0])-1
+    print(chr(w))
 
 
