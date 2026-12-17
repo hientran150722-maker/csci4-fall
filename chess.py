@@ -64,7 +64,7 @@ import random
 a, b = 2, 3
 visited = {(a,b)}
 direction = list(moves)
-random.shuffle(direction)
+random.choice(direction)
 for i in direction:
 
 #keep track of the king move, a and b is different to the previous a b
